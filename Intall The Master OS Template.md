@@ -7,7 +7,8 @@
 ## Create VM Ubuntu
 <details><summary>How to Create VM Step by Step</summary>
 
-#### 1.Create VM in Oracle vm virtualbox
+**Create VM in Oracle vm virtualbox**
+
 1.1 กดปุ่ม New
 
 ![vm_setup1](./images/create_vm/vm_setup1.png)
@@ -29,7 +30,8 @@
 ![vm_setup5](./images/create_vm/vm_setup5.png)
 
 
-#### 2.ตั้งค่า VM ใหม่ หรือ เครื่องที่สร้าง
+**ตั้งค่า VM ใหม่ หรือ เครื่องที่สร้าง**
+
 2.1 กดเข้าตั้งค่า
 
 ![vm_setup6](./images/create_vm/vm_setup6.png)
@@ -70,6 +72,8 @@
 
 ## Setting Ubuntu
 เตรียมพร้อมเครื่องหลักเพราะหากเรา Clone เราจะได้ไม่ต้องทำใหม่ทุกครั้ง
+
+> ไม่จำเป็นต้อง Setting ครบทุกอันก็ได้ เช่น Drive Mount อาจไม่ได้ใช้
 
 ### Package update
 ก่อนอย่างน้อย 1 ครั้งเพื่อพอเครื่องที่ Cloen มาใช้งาน จะได้เป็นรุ่นล่าสุด ไม่ต้องพิมใหม่ทุกครั้ง
