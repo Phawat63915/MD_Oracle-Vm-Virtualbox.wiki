@@ -5,7 +5,7 @@
 | [Debian](https://www.debian.org/)        | - | 
 
 ## Create VM Ubuntu
-<details><summary>Does work</summary>
+<details><summary>How to Create VM Step by Step</summary>
 
 #### 1.Create VM in Oracle vm virtualbox
 1.1 กดปุ่ม New
