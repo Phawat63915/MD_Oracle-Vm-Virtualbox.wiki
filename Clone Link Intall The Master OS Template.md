@@ -71,12 +71,6 @@
 
 </details>
 
-<details><summary>How to Clone Link</summary>
-
-ตัวหนังสือแอบหนีเที่ยวเร็วๆ นี้จะมีเพิ่ม
-
-</details>
-
 ## Setting Ubuntu
 เตรียมพร้อมเครื่องหลักเพราะหากเรา Clone เราจะได้ไม่ต้องทำใหม่ทุกครั้ง
 
@@ -144,3 +138,11 @@ nano /etc/fstab
 ```/etc/fstab
 //192.168.56.1/server_docker /root/phawatv cifs username=administrator,password=IKUDBWicukwktygdukycts,uid=33,gid=33,rw,nounix,iocharset=utf8,file_mode=0777,dir_mode=0777 0 
 ```
+
+## Clone Link VM Ubuntu
+
+<details><summary>How to Clone Link</summary>
+
+ตัวหนังสือแอบหนีเที่ยวเร็วๆ นี้จะมีเพิ่ม
+
+</details>
