@@ -1,5 +1,13 @@
-## [Intall The Master OS Template](../../README.md)
-Ubuntu Server 22.04.1 LTS
+# Oracle vm virtualbox Clone Link 
+
+## 1.Intall The Master OS Template
+
+| IOS Download  | How to |
+| ------------------------------------------------------------- | -----  |
+| [Ubuntu Server](https://ubuntu.com/download/server#downloads) | [22.04.1 LTS](./Intall%20The%20Master%20OS/Ubuntu%20Server%2022.04.1%20LTS/Ubuntu%20Server%2022.04.1%20LTS.md) |
+| [CentOS](https://www.centos.org/download/)        | - | 
+| [Debian](https://www.debian.org/)        | - | 
+
 ### [1.Create VM Ubuntu Server 22.04.1 LTS](./Create%20VM%20Ubuntu%20Server%2022.04.1%20LTS.md)
 ### 3.Setting Ubuntu Server 22.04.1 LTS
 + เตรียมพร้อมเครื่องหลักเพราะหากเรา Clone เราจะได้ไม่ต้องทำใหม่ทุกครั้ง
@@ -66,3 +74,7 @@ nano /etc/fstab
 ```/etc/fstab
 //192.168.56.1/server_docker /root/phawatv cifs username=administrator,password=IKUDBWicukwktygdukycts,uid=33,gid=33,rw,nounix,iocharset=utf8,file_mode=0777,dir_mode=0777 0 
 ```
+
+
+### 3.
+#### 4.
