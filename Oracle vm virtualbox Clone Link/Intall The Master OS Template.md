@@ -1,6 +1,4 @@
-# Oracle vm virtualbox Clone Link 
-
-## 1.Intall The Master OS Template
+# 1.Intall The Master OS Template
 
 | IOS Download  | How to |
 | ------------------------------------------------------------- | -----  |
@@ -8,16 +6,16 @@
 | [CentOS](https://www.centos.org/download/)        | - | 
 | [Debian](https://www.debian.org/)        | - | 
 
-### [1.Create VM Ubuntu Server 22.04.1 LTS](./Create%20VM%20Ubuntu%20Server%2022.04.1%20LTS.md)
-### 3.Setting Ubuntu Server 22.04.1 LTS
+## [1.Create VM Ubuntu Server 22.04.1 LTS](./Create%20VM%20Ubuntu%20Server%2022.04.1%20LTS.md)
+## 3.Setting Ubuntu Server 22.04.1 LTS
 + เตรียมพร้อมเครื่องหลักเพราะหากเรา Clone เราจะได้ไม่ต้องทำใหม่ทุกครั้ง
-#### 3.1 Package update
+### 3.1 Package update
 + ก่อนอย่างน้อย 1 ครั้งเพื่อพอเครื่องที่ Cloen มาใช้งาน จะได้เป็นรุ่นล่าสุด ไม่ต้องพิมใหม่ทุกครั้ง
 
 ```bash
 sudo apt update -y && sudo apt upgrade -y
 ```
-#### 3.2 Setting Network
+### 3.2 Setting Network
 + ตั้งค่า fixip เพื่อไม่ให้ DHCP แก้ไข IP ให้เราหรือสุ่มมั่วทุกคั้งที่เราเปิดเครื่อง
 
 3.1.1 เช็กวง IP ก่อน
@@ -52,7 +50,7 @@ network:
 
 ```
 
-#### 3.3 Enable SSH Root Login
+### 3.3 Enable SSH Root Login
 + ตั้งค่าเพื่อให้สามารถเข้าใช้งานผ่าน SSH ด้วย Root ได้
 
 แก้ไขไฟล์ `sshd_config`
@@ -63,7 +61,7 @@ sudo nano /etc/ssh/sshd_config
 ```/etc/ssh/sshd_config
 PermitRootLogin yes
 ```
-#### 3.4 Drive Mount
+### 3.4 Drive Mount
 + หากเราต้องการ ให้ Linux มีการ Mount Drive ต่างๆ ให้เราใช้งาน สามารถทำได้โดยการแก้ไขไฟล์ `/etc/fstab` และเพิ่มบรรทัดต่างๆ ตามที่เราต้องการอย่างเช่น หากต้องให้เพิ่ม Shere Folder ของ Windows มาที่เครื่อง
 แก้ไขไฟล์ `/etc/fstab`
 ```bash
@@ -76,5 +74,5 @@ nano /etc/fstab
 ```
 
 
-### 3.
-#### 4.
+## 3.
+### 4.
