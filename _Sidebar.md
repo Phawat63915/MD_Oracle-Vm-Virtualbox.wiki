@@ -1,2 +1,2 @@
 **To Do**
-* [[Intall The Master OS Template]]
+* [[Intall The Master OS Template for Clone Link]]

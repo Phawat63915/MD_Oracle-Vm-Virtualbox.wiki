@@ -71,6 +71,12 @@
 
 </details>
 
+<details><summary>How to Clone Link</summary>
+
+ตัวหนังสือแอบหนีเที่ยวเร็วๆ นี้จะมีเพิ่ม
+
+</details>
+
 ## Setting Ubuntu
 เตรียมพร้อมเครื่องหลักเพราะหากเรา Clone เราจะได้ไม่ต้องทำใหม่ทุกครั้ง
 
