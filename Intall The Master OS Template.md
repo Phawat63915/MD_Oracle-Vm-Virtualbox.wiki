@@ -1,6 +1,6 @@
 | IOS Download  | How to |
 | ------------------------------------------------------------- | -----  |
-| [Ubuntu Server](https://ubuntu.com/download/server#downloads) | [22.04.1 LTS](./Intall%20The%20Master%20OS/Ubuntu%20Server%2022.04.1%20LTS/Ubuntu%20Server%2022.04.1%20LTS.md) |
+| [Ubuntu Server](https://ubuntu.com/download/server#downloads) | [22.04.1 LTS](#ubuntu-server) |
 | [CentOS](https://www.centos.org/download/)        | - | 
 | [Debian](https://www.debian.org/)        | - | 
 # Ubuntu Server
