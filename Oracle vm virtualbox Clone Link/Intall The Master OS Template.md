@@ -4,8 +4,71 @@
 | [CentOS](https://www.centos.org/download/)        | - | 
 | [Debian](https://www.debian.org/)        | - | 
 
-## [Create VM Ubuntu Server 22.04.1 LTS](./Create%20VM%20Ubuntu%20Server%2022.04.1%20LTS.md)
-## Setting Ubuntu Server 22.04.1 LTS
+## Create VM Ubuntu
+<details><summary>Does work</summary>
+
+#### 1.Create VM in Oracle vm virtualbox
+1.1 กดปุ่ม New
+
+![vm_setup1](../images/create_vm/vm_setup1.png)
+
+1.2 กำหนดชื่อ VM และประเภท OS ที่ต้องการ
+
+![vm_setup2](../images/create_vm/vm_setup2.png)
+
+1.3 กำหนด RAM และ Hard Disk ที่ต้องการ
+
+![vm_setup3](../images/create_vm/vm_setup3.png)
+
+1.4 กำหนด Hard Disk ที่ต้องการ
+
+![vm_setup4](../images/create_vm/vm_setup4.png)
+
+1.5 กดปุ่ม Finish เพื่อสร้าง VM ใหม่
+
+![vm_setup5](../images/create_vm/vm_setup5.png)
+
+
+#### 2.ตั้งค่า VM ใหม่ หรือ เครื่องที่สร้าง
+2.1 กดเข้าตั้งค่า
+
+![vm_setup6](../images/create_vm/vm_setup6.png)
+
+2.2 กดเข้าไปที่ menu system
+
+![vm_setup7](../images/create_vm/vm_setup7.png)
+
+2.3 กดเข้าไปที่ menu processor
+
+![vm_setup8](../images/create_vm/vm_setup8.png)
+
+2.4 ไปที่หัวข้อ Extended Features และเลือก Enable PAE/NX ติดถูก
+
+![vm_setup9](../images/create_vm/vm_setup9.png)
+
+2.5 ไปที่ menu storage และไปที่หัวข้อ Strorage Devices Controller: SATA Ubuntu Server 22.04.1 LTS
+
+![vm_setup10](../images/create_vm/vm_setup10.png)
+
+2.6 ไปที่หัวข้อ Attributes ไปที่ Hard Disk เลือกติดถูก Solid State Drive (หากเครื่องเราเป็น SSD หรือไม่ก็ได้)
+
+![vm_setup11](../images/create_vm/vm_setup11.png)
+
+2.7 ไปที่ Menu Network และเลือก Adapter 1 และเลือก Bridged Adapter
+
+![vm_setup12](../images/create_vm/vm_setup12.png)
+
+2.8 ไปที่ Adapter 2 
+
+![vm_setup13](../images/create_vm/vm_setup13.png)
+
+2.9 ติด Enable Network Adapter และเลือก Host-only Adapter และกด OK
+
+![vm_setup14](../images/create_vm/vm_setup14.png)
+
+</details>
+
+## Setting Ubuntu
 เตรียมพร้อมเครื่องหลักเพราะหากเรา Clone เราจะได้ไม่ต้องทำใหม่ทุกครั้ง
 
 ### Package update
@@ -65,7 +128,7 @@ PermitRootLogin yes
 ```bash
 nano /etc/fstab
 ```
-2. เพิ่มบรรทัดนี้ ที่ `/etc/fstab`
+2. เพิ่มบรรทัดนี้ ที่ `/etc/fstab` และแก้ Option ต่างๆ ตามที่เราต้องการ
 ```bash
 ```/etc/fstab
 //192.168.56.1/server_docker /root/phawatv cifs username=administrator,password=IKUDBWicukwktygdukycts,uid=33,gid=33,rw,nounix,iocharset=utf8,file_mode=0777,dir_mode=0777 0 
