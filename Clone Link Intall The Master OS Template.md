@@ -94,11 +94,11 @@ ip a
 ```bash
 nano /etc/netplan/01-netcfg.yaml
 ```
+3. แก้ไขไฟล์ `/etc/netplan/01-netcfg.yaml` แก้ไข config ตามต้องการ
 * **Interface:** ปกติชื่อ eth0, eth1 หรือ VM อาจเป็น enp0s3 และ enp0s8 หรือ enp0s9 คือชื่อ Interface หรืออาจเป็นชื่ออื่นๆก็ได้
 * **dhcp4:** หากเป็น `true` จะได้ IP จาก DHCP หากเป็น `false` จะได้ IP จาก addresses ที่เรากำหนด
 * **addresses:** กำหนด IP และ Subnet ที่เราต้องการให้เครื่องนี้ใช้งาน
 * **optional:** หากเป็น `true` จะไม่เกิด error หากเครื่องนี้ไม่มี Interface นี้ หากเป็น `false` จะเกิด error หากเครื่องนี้ไม่มี Interface นี้ (**หากต้องกาารให้เครื่องเปิดเร็ว ปรับเป็น true**)
-3.แก้ไขไฟล์ `/etc/netplan/01-netcfg.yaml` แก้ไข config ตามต้องการ
 ```yaml
 # This is the network config written by 'subiquity'
 network:
