@@ -123,7 +123,7 @@ network:
 ```bash
 sudo nano /etc/ssh/sshd_config
 ```
-2. เพิ่มบรรทัดนี้ ที่ `/etc/ssh/sshd_config` และให้เขียนเพิ่ม `PermitRootLogin 
+2. เพิ่มบรรทัดใหม่นี้ ที่ `/etc/ssh/sshd_config` ว่า `PermitRootLogin` ที่บรรทัดใหม่หรือสุดท้าย
 ```/etc/ssh/sshd_config
 PermitRootLogin yes
 ```
@@ -133,7 +133,7 @@ PermitRootLogin yes
 ```bash
 nano /etc/fstab
 ```
-2. เพิ่มบรรทัดนี้ ที่ `/etc/fstab` และแก้ Option ต่างๆ ตามที่เราต้องการ
+2. เพิ่มบรรทัดใหม่นี้ ที่ `/etc/fstab` และแก้ Option ต่างๆ ตามที่เราต้องการ
 ```bash
 ```/etc/fstab
 //192.168.56.1/server_docker /root/phawatv cifs username=administrator,password=IKUDBWicukwktygdukycts,uid=33,gid=33,rw,nounix,iocharset=utf8,file_mode=0777,dir_mode=0777 0 
