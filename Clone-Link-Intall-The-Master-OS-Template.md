@@ -4,9 +4,8 @@
 | [Ubuntu Server](https://ubuntu.com/download/server#downloads) | [22.04.1 LTS](#ubuntu-server) |
 | [CentOS](https://www.centos.org/download/)        | - | 
 | [Debian](https://www.debian.org/)        | - | 
-# Ubuntu Server
-- Ubuntu Server 22.04.1 LTS
-## Create VM Ubuntu
+
+# Create VM Ubuntu
 <details><summary>How to Create VM Step by Step</summary>
 
 **Create VM in Oracle vm virtualbox**
@@ -72,6 +71,8 @@
 
 </details>
 
+# Ubuntu and Debian Server
+- Ubuntu Server 22.04.1 LTS
 ## Setting Ubuntu
 เตรียมพร้อมเครื่องหลักเพราะหากเรา Clone เราจะได้ไม่ต้องทำใหม่ทุกครั้ง
 
