@@ -142,6 +142,9 @@ nano /etc/fstab
 //192.168.56.1/server_docker /root/phawatv cifs username=administrator,password=IKUDBWicukwktygdukycts,uid=33,gid=33,rw,nounix,iocharset=utf8,file_mode=0777,dir_mode=0777 0 
 ```
 
+## CentOS, Fedora and Red Hat
+Ops! is not ready yet
+
 # Clone Link VM Ubuntu
 
 <details><summary>How to Clone Link</summary>
