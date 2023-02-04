@@ -71,13 +71,13 @@
 
 </details>
 
-# Ubuntu and Debian Server
-- Ubuntu Server 22.04.1 LTS
-## Setting Ubuntu
+# Setting and Setup
 เตรียมพร้อมเครื่องหลักเพราะหากเรา Clone เราจะได้ไม่ต้องทำใหม่ทุกครั้ง
 
 > ไม่จำเป็นต้อง Setting ครบทุกอันก็ได้ เช่น Drive Mount อาจไม่ได้ใช้
 
+## Ubuntu and Debian Server
+- Ubuntu Server 22.04.1 LTS
 ### Package update
 ก่อนอย่างน้อย 1 ครั้งเพื่อพอเครื่องที่ Cloen มาใช้งาน จะได้เป็นรุ่นล่าสุด ไม่ต้องพิมใหม่ทุกครั้ง
 
@@ -142,7 +142,7 @@ nano /etc/fstab
 //192.168.56.1/server_docker /root/phawatv cifs username=administrator,password=IKUDBWicukwktygdukycts,uid=33,gid=33,rw,nounix,iocharset=utf8,file_mode=0777,dir_mode=0777 0 
 ```
 
-## Clone Link VM Ubuntu
+# Clone Link VM Ubuntu
 
 <details><summary>How to Clone Link</summary>
 
