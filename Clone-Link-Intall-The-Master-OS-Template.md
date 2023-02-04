@@ -124,7 +124,7 @@ network:
 
 1. แก้ไขไฟล์ `sshd_config`
 ```bash
-sudo nano /etc/ssh/sshd_config
+sudo vi /etc/ssh/sshd_config
 ```
 2. เพิ่มบรรทัดใหม่นี้ ที่ `/etc/ssh/sshd_config` ว่า `PermitRootLogin yes` ที่บรรทัดใหม่หรือสุดท้าย
 ```/etc/ssh/sshd_config
@@ -134,7 +134,7 @@ PermitRootLogin yes
 หากเราต้องการ ให้ Linux มีการ Mount Drive ต่างๆ ให้เราใช้งาน สามารถทำได้โดยการแก้ไขไฟล์ `/etc/fstab` และเพิ่มบรรทัดต่างๆ ตามที่เราต้องการอย่างเช่น หากต้องให้เพิ่ม Shere Folder ของ Windows มาที่เครื่อง
 1. แก้ไขไฟล์ `/etc/fstab`
 ```bash
-nano /etc/fstab
+vi /etc/fstab
 ```
 2. เพิ่มบรรทัดใหม่นี้ ที่ `/etc/fstab` และแก้ Option ต่างๆ ตามที่เราต้องการ
 ```bash
@@ -144,6 +144,59 @@ nano /etc/fstab
 
 ## CentOS, Fedora and Red Hat
 Ops! is not ready yet
+
+### Setting Network
+ตั้งค่า fixip เพื่อไม่ให้ DHCP แก้ไข IP ให้เราหรือสุ่มมั่วทุกคั้งที่เราเปิดเครื่อง
+
+1. เช็กวง IP ก่อน ดูว่าชื่อ Interface ที่เราใช้งานอยู่ ส่วนมากจะพบว่าเป็น ETH0 และ ETH1 แต่ถ้าเป็น VM อาจจะเป็น enp0s3 และ enp0s8 หรือ enp0s9 ก็ได้ และดูว่า เราได้รับ IP อะไร จาก DHCP มา
+
+```bash
+ip a
+```
+2. เข้า Directory ที่เก็บ config ของ Network ที่ `/etc/sysconfig/network-scripts/`
+```bash
+cd /etc/sysconfig/network-scripts/
+```
+> **Note:** จะไม่มีเหมือน Ubuntu ที่ตั้งค่าหลายๆ Interface ได้ในไฟล์เดียว แต่เราจะต้องไปแก้ที่ `/etc/sysconfig/network-scripts/` และเพิ่มไฟล์ใหม่ โดย 1 ไฟล์ จะเป็นการ config 1 Interface และต้องตั้งชื่อไฟล์ให้เหมือนกับ Interface ที่เราต้องการ และต้องเป็น `ifcfg-<interface name>` ตัวอย่างเช่น ถ้าเราต้องการ config ให้ Interface ชื่อ `enp0s8` ให้เราต้องสร้างไฟล์ชื่อ `ifcfg-enp0s8` และเพิ่ม config ต่างๆ ในไฟล์นั้น
+
+3. สร้างไฟล์ใหม่ โดยใช้คำสั่ง `touch <file name>` และตั้งชื่อให้เหมือนกับ Interface ที่เราต้องการ และเพิ่ม config ต่างๆ ในไฟล์นั้น
+4. เปิดไฟล์ที่เราสร้างขึ้นมา และเพิ่ม config ต่างๆ ในไฟล์นั้น ตัวอย่างเช่น
+
+* **TYPE** คือ ประเภทของ Interface ที่เราต้องการ โดยในที่นี้เราจะใช้ Ethernet และใช้คำสั่ง `TYPE=Ethernet`
+* **PROXY_METHOD** คือ การใช้งาน Proxy ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `PROXY_METHOD=none`
+* **BROWSER_ONLY** คือ การใช้งาน Browser ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `BROWSER_ONLY=no`
+* **BOOTPROTO** คือ การใช้งาน Boot Protocol ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `BOOTPROTO=none`
+* **IPADDR** คือ การใช้งาน IP Address ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `IPADDR=
+* **DEFROUTE** คือ การใช้งาน Default Route ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `DEFROUTE=yes`
+* **IPV4_FAILURE_FATAL** คือ การใช้งาน IPV4 Failure Fatal ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `IPV4_FAILURE_FATAL=no`
+* **IPV6INIT** คือ การใช้งาน IPV6 ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `IPV6INIT=yes`
+* **IPV6_AUTOCONF** คือ การใช้งาน IPV6 Auto Configuration ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `IPV6_AUTOCONF=yes`
+* **IPV6_DEFROUTE** คือ การใช้งาน IPV6 Default Route ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `IPV6_DEFROUTE=yes`
+* **IPV6_FAILURE_FATAL** คือ การใช้งาน IPV6 Failure Fatal ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `IPV6_FAILURE_FATAL=no`
+* **IPV6_ADDR_GEN_MODE** คือ การใช้งาน IPV6 Address Generation Mode ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `IPV6_ADDR_GEN_MODE=eui64`
+* **NAME** คือ การใช้งาน Name ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `NAME=enp0s8`
+* **UUID** คือ การใช้งาน UUID ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `UUID=1bec0102-f5a7-4876-865d-58145cf7908d`
+* **DEVICE** คือ การใช้งาน Device ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `DEVICE=enp0s8`
+* **ONBOOT** คือ การใช้งาน On Boot ใน Interface นั้น โดยในที่นี้เราจะใช้คำสั่ง `ONBOOT=yes`
+
+```
+TYPE=Ethernet
+PROXY_METHOD=none
+BROWSER_ONLY=no
+BOOTPROTO=none
+IPADDR=192.168.56.91
+DEFROUTE=yes
+IPV4_FAILURE_FATAL=no
+IPV6INIT=yes
+IPV6_AUTOCONF=yes
+IPV6_DEFROUTE=yes
+IPV6_FAILURE_FATAL=no
+IPV6_ADDR_GEN_MODE=eui64
+NAME=enp0s8
+UUID=1bec0102-f5a7-4876-865d-58145cf7908d
+DEVICE=enp0s8
+ONBOOT=yes
+```
 
 # Clone Link VM Ubuntu
 
