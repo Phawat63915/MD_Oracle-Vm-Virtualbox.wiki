@@ -1,8 +1,8 @@
 <!-- # Clone Link Intall The Master OS Template -->
 | IOS Download  | How to |
 | ------------------------------------------------------------- | -----  |
-| [Ubuntu Server](https://ubuntu.com/download/server#downloads) | [22.04.1 LTS](#Ubuntu-and-Debian-Server) |
-| [CentOS](https://www.centos.org/download/)                    | [7 & 8](#CentOS%2C-Fedora-and-Red-Hat) | 
+| [Ubuntu Server](https://ubuntu.com/download/server#downloads) | [22.04.1 LTS](#ubuntu-and-debian-server) |
+| [CentOS](https://www.centos.org/download/)                    | [7 & 8](#centos-fedora-and-red-hat) | 
 | [Debian](https://www.debian.org/)        | - | 
 
 # Create VM Ubuntu
