@@ -197,11 +197,11 @@ UUID=1bec0102-f5a7-4876-865d-58145cf7908d
 DEVICE=enp0s8
 ONBOOT=yes
 ```
-
+<!-- 
 # Clone Link VM Ubuntu
 
 <details><summary>How to Clone Link</summary>
 
 ตัวหนังสือแอบหนีเที่ยวเร็วๆ นี้จะมีเพิ่ม
 
-</details>
+</details> -->
